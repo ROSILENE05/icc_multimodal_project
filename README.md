@@ -33,5 +33,13 @@ Este projeto apresenta uma arquitetura de alta performance para uma **Interface 
 | **Latência de Inferência (Média)** | 0.007 ms |
 | **Footprint de Memória** | < 1MB |
 
+## 🚀 Como Executar
+1. Clone o repositório:
+   `git clone https://github.com/ROSILENE05/icc_multimodal_project.git`
+2. Construa o contêiner de produção:
+   `docker build -t icc-multimodal .`
+3. Execute o serviço:
+   `docker run -p 8000:8000 icc-multimodal`
+
 ---
 *Desenvolvido como uma solução de alta performance para neurotecnologia assistiva.*
