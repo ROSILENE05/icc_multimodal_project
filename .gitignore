@@ -1,0 +1,17 @@
+
+# Pastas de ambiente
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+env/
+
+# Dados brutos e processados (Não versionar dados pesados no Git)
+2_data/raw/*.csv
+2_data/processed/*.csv
+
+# Artefatos legados
+5_models/weights/*.h5
+
+# Logs e arquivos de sistema
+*.log
+.DS_Store
